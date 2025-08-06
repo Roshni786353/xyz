@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+		<!--	created with www.mysitemapgenerator.com	-->
+		<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+	<loc>https://studypro-tracker.netlify.app/</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/exams</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/goals</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/sessions</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/analytics</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/materials</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/settings</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/privacy-policy</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/terms-of-service</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/help-center</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://studypro-tracker.netlify.app/contact-us</loc>
+	<lastmod>2025-08-06T11:46:49+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+</urlset>
